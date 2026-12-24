@@ -161,27 +161,20 @@ Personal portfolio website showcasing web development work.
 
 ---
 
+
 ### 📈 Contribution Activity Graph
 
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sambit71936&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Activity Graph"/>
-
-</div>
+![GitHub Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Sambit71936&theme=tokyo-night&hide_border=true&area=true)
 
 ---
 
 <!-- ==================== GITHUB TROPHIES ==================== -->
 
+
 ## 🏆 GitHub Achievements
 
-<div align="center">
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Sambit71936&theme=tokyonight&no-frame=true&no-bg=true&column=4)
 
-<img src="https://github-profile-trophy.vercel.app/?username=Sambit71936&theme=tokyonight&no-frame=true&no-bg=true&column=4&margin-w=10" width="100%" alt="GitHub Trophies"/>
-
-</div>
-
----
 
 <!-- ==================== CONNECT ==================== -->
 
