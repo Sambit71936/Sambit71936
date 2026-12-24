@@ -36,167 +36,186 @@ I enjoy exploring new technologies, solving problems and building projects that 
 
 ---
 
-\<!-- ==================== TECH STACK ==================== -->
+
+<!-- ==================== TECH STACK ==================== -->
 
 ## 🛠️ Languages & Technologies
 
-### Programming Languages
+### 💻 Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,c,cpp,js](https://skillicons.dev/icons?i=python,c,cpp,js)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,js" alt="Programming Languages"/>
+</p>
 
-### Web Development
+### 🌐 Web Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,nodejs](https://skillicons.dev/icons?i=html,css,react,nodejs)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs" alt="Web Development"/>
+</p>
 
-### Database & Tools
+### 🗄️ Database & Tools
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,mongodb,git,github,figma,arduino](https://skillicons.dev/icons?i=mysql,mongodb,git,github,figma,arduino)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,figma,arduino" alt="Database and Tools"/>
+</p>
 
-### Currently Exploring
+### 📚 Currently Exploring
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Machine%20Learning-Exploring-blue?style=flat-square](https://img.shields.io/badge/Machine%20Learning-Exploring-blue?style=flat-square)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Apache%20Spark-Learning-orange?style=flat-square](https://img.shields.io/badge/Apache%20Spark-Learning-orange?style=flat-square)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Databricks-Learning-red?style=flat-square](https://img.shields.io/badge/Databricks-Learning-red?style=flat-square)"/>
-&#x20; \<img src="[https://img.shields.io/badge/FastAPI-Learning-009688?style=flat-square](https://img.shields.io/badge/FastAPI-Learning-009688?style=flat-square)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Cloud%20Technologies-Learning-blue?style=flat-square](https://img.shields.io/badge/Cloud%20Technologies-Learning-blue?style=flat-square)"/>
-\</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/Machine%20Learning-Exploring-blue?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Apache%20Spark-Learning-orange?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Databricks-Learning-red?style=flat-square"/>
+  <img src="https://img.shields.io/badge/FastAPI-Learning-009688?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Cloud%20Technologies-Learning-blue?style=flat-square"/>
+</p>
 
 ---
 
-\<!-- ==================== FEATURED PROJECTS ==================== -->
+<!-- ==================== FEATURED PROJECTS ==================== -->
 
 ## 🚀 Featured Projects
 
-\<table>
-\<tr>
-\<td width="50%">
-\<h3 align="center">🌍 Disaster Vision Transformer\</h3>
-\<div align="center">
-\<a href="[https://github.com/Sambit71936/DisasterVisionTransformer](https://github.com/Sambit71936/DisasterVisionTransformer)">
-\<img src="[https://github-readme-stats.vercel.app/api/pin/?username=Sambit71936&repo=DisasterVisionTransformer&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=Sambit71936\&repo=DisasterVisionTransformer\&theme=tokyonight\&hide_border=true)" width="100%" alt="Disaster Vision Transformer"/>
-\</a>
-\</div>
-\<p align="center">Explore my work involving Python and Vision Transformer-based disaster analysis.\</p>
-\</td>
+<table>
+<tr>
+<td width="50%" align="center">
 
-\<td width="50%">
-\<h3 align="center">📺 Netflix Clone\</h3>
-\<div align="center">
-\<a href="[https://github.com/Sambit71936/NETFLIX-Clone](https://github.com/Sambit71936/NETFLIX-Clone)">
-\<img src="[https://github-readme-stats.vercel.app/api/pin/?username=Sambit71936&repo=NETFLIX-Clone&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=Sambit71936\&repo=NETFLIX-Clone\&theme=tokyonight\&hide_border=true)" width="100%" alt="Netflix Clone"/>
-\</a>
-\</div>
-\<p align="center">A frontend development project inspired by the Netflix streaming interface.\</p>
-\</td>
-\</tr>
+### 🌍 Disaster Vision Transformer
 
-\<tr>
-\<td width="50%">
-\<h3 align="center">🎵 Spotify Clone\</h3>
-\<div align="center">
-\<a href="[https://github.com/Sambit71936/SPOTIFY--Clone](https://github.com/Sambit71936/SPOTIFY--Clone)">
-\<img src="[https://github-readme-stats.vercel.app/api/pin/?username=Sambit71936&repo=SPOTIFY--Clone&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=Sambit71936\&repo=SPOTIFY--Clone\&theme=tokyonight\&hide_border=true)" width="100%" alt="Spotify Clone"/>
-\</a>
-\</div>
-\<p align="center">A web development project inspired by the Spotify music interface.\</p>
-\</td>
+<a href="https://github.com/Sambit71936/DisasterVisionTransformer">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Sambit71936&repo=DisasterVisionTransformer&theme=tokyonight&hide_border=true" width="100%" alt="Disaster Vision Transformer"/>
+</a>
 
-\<td width="50%">
-\<h3 align="center">💻 Portfolio Website\</h3>
-\<div align="center">
-\<a href="[https://github.com/Sambit71936/Portfolio-1](https://github.com/Sambit71936/Portfolio-1)">
-\<img src="[https://github-readme-stats.vercel.app/api/pin/?username=Sambit71936&repo=Portfolio-1&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=Sambit71936\&repo=Portfolio-1\&theme=tokyonight\&hide_border=true)" width="100%" alt="Portfolio"/>
-\</a>
-\</div>
-\<p align="center">My personal portfolio website showcasing web development work.\</p>
-\</td>
-\</tr>
-\</table>
+Python-based project exploring Vision Transformers for disaster analysis.
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/Sambit71936?tab=repositories](https://github.com/Sambit71936?tab=repositories)">
-&#x20;   \<img src="[https://img.shields.io/badge/Explore%20All%20Repositories-161B22?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore%20All%20Repositories-161B22?style=for-the-badge\&logo=github\&logoColor=white)"/>
-&#x20; \</a>
-\</p>
+</td>
+
+<td width="50%" align="center">
+
+### 📺 Netflix Clone
+
+<a href="https://github.com/Sambit71936/NETFLIX-Clone">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Sambit71936&repo=NETFLIX-Clone&theme=tokyonight&hide_border=true" width="100%" alt="Netflix Clone"/>
+</a>
+
+Frontend development project inspired by the Netflix streaming interface.
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
+
+### 🎵 Spotify Clone
+
+<a href="https://github.com/Sambit71936/SPOTIFY--Clone">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Sambit71936&repo=SPOTIFY--Clone&theme=tokyonight&hide_border=true" width="100%" alt="Spotify Clone"/>
+</a>
+
+Web development project inspired by the Spotify music interface.
+
+</td>
+
+<td width="50%" align="center">
+
+### 💻 Portfolio Website
+
+<a href="https://github.com/Sambit71936/Portfolio-1">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Sambit71936&repo=Portfolio-1&theme=tokyonight&hide_border=true" width="100%" alt="Portfolio Website"/>
+</a>
+
+Personal portfolio website showcasing web development work.
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/Sambit71936?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore%20All%20Repositories-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Explore All Repositories"/>
+  </a>
+</p>
 
 ---
 
-\<!-- ==================== GITHUB ANALYTICS ==================== -->
+<!-- ==================== GITHUB ANALYTICS ==================== -->
 
 ## 📊 GitHub Analytics
 
-\<div align="center">
+<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Sambit71936&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Sambit71936\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true\&rank_icon=github)" alt="GitHub Statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sambit71936&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" alt="GitHub Statistics"/>
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Sambit71936&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=Sambit71936\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Top Languages"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sambit71936&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
 
-\</div>
+</div>
+
+---
 
 ### 🔥 Contribution Streak
 
-\<div align="center">
+<div align="center">
 
-\<img width="75%" src="[https://streak-stats.demolab.com?user=Sambit71936&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Sambit71936\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=Sambit71936&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
 
-\</div>
+</div>
+
+---
 
 ### 📈 Contribution Activity Graph
 
-\<div align="center">
+<div align="center">
 
-\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Sambit71936&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=Sambit71936\&theme=tokyo-night\&hide_border=true\&area=true)" alt="GitHub Contribution Activity Graph"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sambit71936&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Activity Graph"/>
 
-\</div>
+</div>
 
 ---
 
-\<!-- ==================== GITHUB TROPHIES ==================== -->
+<!-- ==================== GITHUB TROPHIES ==================== -->
 
 ## 🏆 GitHub Achievements
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-profile-trophy.vercel.app/?username=Sambit71936&theme=tokyonight&no-frame=true&no-bg=true&column=4&margin-w=10](https://github-profile-trophy.vercel.app/?username=Sambit71936\&theme=tokyonight\&no-frame=true\&no-bg=true\&column=4\&margin-w=10)" width="100%" alt="GitHub Trophies"/>
+<img src="https://github-profile-trophy.vercel.app/?username=Sambit71936&theme=tokyonight&no-frame=true&no-bg=true&column=4&margin-w=10" width="100%" alt="GitHub Trophies"/>
 
-\</div>
+</div>
 
 ---
 
-\<!-- ==================== CONNECT ==================== -->
+<!-- ==================== CONNECT ==================== -->
 
 ## 🤝 Connect With Me
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://linkedin.com/in/sambit-kumar-jena-2766722b0](https://linkedin.com/in/sambit-kumar-jena-2766722b0)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
-\</a>
+<a href="https://linkedin.com/in/sambit-kumar-jena-2766722b0">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
 
-\<a href="mailto\:sambitjena438\@gmail.com">
-\<img src="[https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Gmail"/>
-\</a>
+<a href="mailto:sambitjena438@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+</a>
 
-\<a href="[https://www.hackerrank.com/sambitjena438](https://www.hackerrank.com/sambitjena438)">
-\<img src="[https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white](https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge\&logo=hackerrank\&logoColor=white)" alt="HackerRank"/>
-\</a>
+<a href="https://www.hackerrank.com/sambitjena438">
+  <img src="https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/>
+</a>
 
-\<a href="[https://leetcode.com/u/OZ0ydWFy2F/](https://leetcode.com/u/OZ0ydWFy2F/)"> \<img src="[https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" alt="LeetCode"/> \</a>
+<a href="https://leetcode.com/u/OZ0ydWFy2F/">
+  <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+</a>
 
-\<a href="[https://instagram.com/sambit_kr_jena](https://instagram.com/sambit_kr_jena)"> \<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" alt="Instagram"/> \</a>
+<a href="https://instagram.com/sambit_kr_jena">
+  <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+</a>
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<!-- ==================== FOOTER ==================== -->
+
+<div align="center">
 
 ### 💭 Developer's Note
 
@@ -204,6 +223,6 @@ I enjoy exploring new technologies, solving problems and building projects that 
 
 **Thanks for visiting my profile! Let's connect and build something amazing. 🚀**
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=100\&section=footer)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="Footer"/>
 
-\</div>
+</div>
