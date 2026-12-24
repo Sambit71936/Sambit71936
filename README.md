@@ -1,21 +1,23 @@
-&#x20;\<!-- ==================== HEADER ==================== -->
 
-\<div align="center">
+<!-- ==================== HEADER ==================== -->
 
-\<img src="[https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0F2027,50:203A43,100:2C5364&text=Sambit%20Kumar%20Jena&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=45&desc=Software%20Developer%20%7C%20AI%2FML%20%7C%20Data%20Engineering&descAlignY=65&descSize=17](https://capsule-render.vercel.app/api?type=venom\&height=220\&color=0:0F2027,50:203A43,100:2C5364\&text=Sambit%20Kumar%20Jena\&fontSize=42\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=45\&desc=Software%20Developer%20%7C%20AI%2FML%20%7C%20Data%20Engineering\&descAlignY=65\&descSize=17)" width="100%" />
+<div align="center">
 
-\<h3>Building, Learning & Turning Ideas into Real-World Solutions 🚀\</h3>
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0F2027,50:203A43,100:2C5364&text=Sambit%20Kumar%20Jena&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=45&desc=Software%20Developer%20%7C%20AI%2FML%20%7C%20Data%20Engineering&descAlignY=65&descSize=17" width="100%" alt="Sambit Kumar Jena Header"/>
 
-\<p>
-&#x20; \<a href="[https://github.com/Sambit71936](https://github.com/Sambit71936)">
-&#x20;   \<img src="[https://komarev.com/ghpvc/?username=Sambit71936&label=Profile%20Views&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=Sambit71936\&label=Profile%20Views\&color=0e75b6\&style=for-the-badge)" alt="Profile Views"/>
-&#x20; \</a>
-&#x20; \<img src="[https://img.shields.io/badge/Open%20to-Collaboration-success?style=for-the-badge&logo=github](https://img.shields.io/badge/Open%20to-Collaboration-success?style=for-the-badge\&logo=github)" alt="Open to collaboration"/>
-\</p>
+  <h3>Building, Learning & Turning Ideas into Real-World Solutions 🚀</h3>
 
-\</div>
+  <p>
+    <a href="https://github.com/Sambit71936">
+      <img src="https://komarev.com/ghpvc/?username=Sambit71936&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views"/>
+    </a>
+    <img src="https://img.shields.io/badge/Open%20to-Collaboration-success?style=for-the-badge&logo=github" alt="Open to Collaboration"/>
+  </p>
+
+</div>
 
 ---
+
 
 \<!-- ==================== ABOUT ME ==================== -->
 
